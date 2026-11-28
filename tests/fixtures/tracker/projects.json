@@ -1,0 +1,74 @@
+{
+  "projects": [
+    {
+      "access_level": {
+        "id": 55,
+        "label": "developer",
+        "name": "developer"
+      },
+      "categories": [
+        {
+          "enabled": true,
+          "id": 3,
+          "name": "Back end",
+          "project": {
+            "id": 1,
+            "name": "Webship site"
+          }
+        },
+        {
+          "enabled": true,
+          "id": 1,
+          "name": "General",
+          "project": {
+            "id": 0,
+            "name": null
+          }
+        },
+        {
+          "enabled": true,
+          "id": 2,
+          "name": "Interface",
+          "project": {
+            "id": 1,
+            "name": "Webship site"
+          }
+        }
+      ],
+      "custom_fields": [],
+      "description": "The project the scenarios report and work on.",
+      "enabled": true,
+      "id": 1,
+      "inherit_global": true,
+      "name": "Webship site",
+      "status": {
+        "id": 10,
+        "label": "development",
+        "name": "development"
+      },
+      "versions": [
+        {
+          "description": "The first release.",
+          "id": 1,
+          "name": "1.0",
+          "obsolete": false,
+          "released": true,
+          "timestamp": "2026-11-28T12:35:20+00:00"
+        },
+        {
+          "description": "The next release.",
+          "id": 2,
+          "name": "1.1",
+          "obsolete": false,
+          "released": false,
+          "timestamp": "2026-11-28T12:35:20+00:00"
+        }
+      ],
+      "view_state": {
+        "id": 10,
+        "label": "public",
+        "name": "public"
+      }
+    }
+  ]
+}

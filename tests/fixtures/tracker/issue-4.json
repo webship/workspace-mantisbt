@@ -1,0 +1,255 @@
+{
+  "issues": [
+    {
+      "category": {
+        "id": 2,
+        "name": "Interface"
+      },
+      "created_at": "2026-11-28T12:35:20+00:00",
+      "description": "The error page after a failed upload has no link back to the issue.",
+      "fixed_in_version": {
+        "id": 1,
+        "name": "1.0"
+      },
+      "handler": {
+        "email": "someone@example.org",
+        "id": 3,
+        "name": "developer",
+        "real_name": "Developer Test"
+      },
+      "history": [
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "New Issue",
+          "type": {
+            "id": 1,
+            "name": "issue-new"
+          },
+          "user": {
+            "id": 2,
+            "name": "manager"
+          }
+        },
+        {
+          "change": "related to 0000003",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "issue": {
+            "id": 3
+          },
+          "message": "Relationship added",
+          "relationship": {
+            "id": 1,
+            "label": "related to",
+            "name": "related-to"
+          },
+          "type": {
+            "id": 18,
+            "name": "relationship-added"
+          },
+          "user": {
+            "id": 2,
+            "name": "manager"
+          }
+        },
+        {
+          "change": " => developer",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Assigned To",
+            "name": "handler"
+          },
+          "message": "Assigned To",
+          "new_value": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          },
+          "old_value": {
+            "id": 0
+          },
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 2,
+            "name": "manager"
+          }
+        },
+        {
+          "change": " => 1.0",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Target Version",
+            "name": "target_version"
+          },
+          "message": "Target Version",
+          "new_value": "1.0",
+          "old_value": "",
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 2,
+            "name": "manager"
+          }
+        },
+        {
+          "change": " => 1.0",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Fixed in Version",
+            "name": "fixed_in_version"
+          },
+          "message": "Fixed in Version",
+          "new_value": "1.0",
+          "old_value": "",
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 2,
+            "name": "manager"
+          }
+        },
+        {
+          "change": "new => closed",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Status",
+            "name": "status"
+          },
+          "message": "Status",
+          "new_value": {
+            "color": "#c9ccc4",
+            "id": 90,
+            "label": "closed",
+            "name": "closed"
+          },
+          "old_value": {
+            "color": "#fcbdbd",
+            "id": 10,
+            "label": "new",
+            "name": "new"
+          },
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 2,
+            "name": "manager"
+          }
+        },
+        {
+          "change": "open => fixed",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Resolution",
+            "name": "resolution"
+          },
+          "message": "Resolution",
+          "new_value": {
+            "id": 20,
+            "label": "fixed",
+            "name": "fixed"
+          },
+          "old_value": {
+            "id": 10,
+            "label": "open",
+            "name": "open"
+          },
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 2,
+            "name": "manager"
+          }
+        }
+      ],
+      "id": 4,
+      "priority": {
+        "id": 30,
+        "label": "normal",
+        "name": "normal"
+      },
+      "project": {
+        "id": 1,
+        "name": "Webship site"
+      },
+      "relationships": [
+        {
+          "id": 1,
+          "issue": {
+            "handler": {
+              "email": "someone@example.org",
+              "id": 3,
+              "name": "developer",
+              "real_name": "Developer Test"
+            },
+            "id": 3,
+            "resolution": {
+              "id": 20,
+              "label": "fixed",
+              "name": "fixed"
+            },
+            "status": {
+              "color": "#d2f5b0",
+              "id": 80,
+              "label": "resolved",
+              "name": "resolved"
+            },
+            "summary": "Attachments larger than 2 MB fail"
+          },
+          "type": {
+            "id": 1,
+            "label": "related to",
+            "name": "related-to"
+          }
+        }
+      ],
+      "reporter": {
+        "id": 2,
+        "name": "manager"
+      },
+      "reproducibility": {
+        "id": 70,
+        "label": "have not tried",
+        "name": "have not tried"
+      },
+      "resolution": {
+        "id": 20,
+        "label": "fixed",
+        "name": "fixed"
+      },
+      "severity": {
+        "id": 50,
+        "label": "minor",
+        "name": "minor"
+      },
+      "status": {
+        "color": "#c9ccc4",
+        "id": 90,
+        "label": "closed",
+        "name": "closed"
+      },
+      "sticky": false,
+      "summary": "The upload error page has no way back",
+      "target_version": {
+        "id": 1,
+        "name": "1.0"
+      },
+      "updated_at": "2026-11-28T12:35:20+00:00",
+      "view_state": {
+        "id": 10,
+        "label": "public",
+        "name": "public"
+      }
+    }
+  ]
+}

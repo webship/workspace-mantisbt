@@ -1,0 +1,118 @@
+{
+  "name": "@webship.co/workspace-mantisbt",
+  "version": "1.0.0",
+  "description": "MantisBT for Webship Workspace: the builder (`cmd-mantisbt-project.sh`, a site of the open-source issue tracker on the Workspace's php stack, from MantisBT's release tarball, its SHA-256 checked), its tool (`cmd-tools-mantisbt-cli.sh`), the default accounts on MantisBT's access levels and a sample project, its issues as work items of the Workspace's trackers, and its AI agents, skills, commands and prompts.",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webship/workspace-mantisbt.git"
+  },
+  "workspacePlugin": {
+    "name": "mantisbt",
+    "label": "MantisBT",
+    "summary": "A builder for MantisBT sites with a sample project on the php stack; its issues as work items",
+    "needs": [
+      [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "ai-agents",
+      "ai-skills",
+      "ai-commands",
+      "ai-prompts"
+    ],
+    "typeActions": {
+      "mantisbt": [
+        "sites",
+        "code"
+      ]
+    },
+    "settingsFile": "plugin.mantisbt.settings.yml",
+    "settingsTemplate": "config/plugin.mantisbt.settings.yml",
+    "labels": "config/settings.labels.yml",
+    "commands": {
+      "types": [
+        "sites"
+      ],
+      "workspaces": [
+        "dev",
+        "test",
+        "sandboxes",
+        "demos"
+      ],
+      "files": [
+        "commands/cmd-mantisbt-project.sh",
+        "commands/cmd-tools-mantisbt-cli.sh"
+      ]
+    },
+    "scripts": {
+      "functions": [
+        "scripts/functions/fun-mantisbt.sh"
+      ],
+      "args": [
+        "scripts/args/arg-mantisbt.sh",
+        "scripts/args/arg-mantisbt-cli.sh"
+      ],
+      "machine": [
+        "scripts/mantisbt-site.php",
+        "testing/site.feature"
+      ]
+    },
+    "ai": {
+      "agents": [
+        "ai/agents/mantisbt-site-builder.md",
+        "ai/agents/mantisbt-tester.md",
+        "ai/agents/mantisbt-issue-worker.md"
+      ],
+      "skills": [
+        "ai/skills/mantisbt-scenarios"
+      ],
+      "commands": [
+        "ai/commands/mantisbt-test.md"
+      ],
+      "prompts": [
+        "ai/prompts/mantisbt-build-and-test.md",
+        "ai/prompts/mantisbt-issue-to-branch.md"
+      ]
+    },
+    "features": [
+      "features/mantisbt.feature",
+      "features/mantisbt-runtimes.feature"
+    ],
+    "featuresSite": "cmd-mantisbt-project.sh ci-mantisbt --install --add-users --sample-content --runtime docker"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "files": [
+    "dist/src",
+    "ai",
+    "commands",
+    "config",
+    "features",
+    "scripts",
+    "testing",
+    "README.md"
+  ],
+  "dependencies": {
+    "@webship.co/workspace-tracker": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@webship.co/workspace-plugin-api": "^1.0.11",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

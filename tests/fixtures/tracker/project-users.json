@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "access_level": {
+        "id": 55,
+        "label": "developer",
+        "name": "developer"
+      },
+      "email": "someone@example.org",
+      "id": 3,
+      "name": "developer",
+      "real_name": "Developer Test"
+    },
+    {
+      "access_level": {
+        "id": 70,
+        "label": "manager",
+        "name": "manager"
+      },
+      "id": 2,
+      "name": "manager"
+    },
+    {
+      "access_level": {
+        "id": 25,
+        "label": "reporter",
+        "name": "reporter"
+      },
+      "id": 5,
+      "name": "reporter"
+    },
+    {
+      "access_level": {
+        "id": 40,
+        "label": "updater",
+        "name": "updater"
+      },
+      "id": 4,
+      "name": "updater"
+    },
+    {
+      "access_level": {
+        "id": 10,
+        "label": "viewer",
+        "name": "viewer"
+      },
+      "id": 6,
+      "name": "viewer"
+    },
+    {
+      "access_level": {
+        "id": 90,
+        "label": "administrator",
+        "name": "administrator"
+      },
+      "id": 1,
+      "name": "webmaster"
+    }
+  ]
+}

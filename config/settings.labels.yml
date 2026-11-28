@@ -1,0 +1,60 @@
+# Labels for core/config/plugin.mantisbt.settings.yml, merged into the Settings page.
+url:
+  label: MantisBT address
+  info: 'The site the dashboard reads issues from: https://<name>.ddev.site for one the builder made, or your own. No trailing slash.'
+username:
+  label: Username
+  info: 'The username of the account the dashboard reads (and, with writes on, writes) as.'
+token:
+  label: API token
+  info: 'The API token of that account, so the dashboard acts as that person: `bash cmd-tools-mantisbt-cli.sh <site> --connect <login>` makes one with MantisBT''s own code (My Account → API Tokens on your own MantisBT). Never printed.'
+allow_writes:
+  label: Writes to MantisBT (issues)
+  info: 'Off: the AI works on a branch and nothing leaves this machine. On: you may add a note to an issue, change its status (resolved and closed with the resolution fixed), tag it and assign it, and report a new one, each a click after a preview, each a line in actions.log.'
+  options:
+    "false": "Off — nothing is written to MantisBT (default)"
+    "true": "On — each write is your click after a preview"
+max_agents:
+  label: Author sessions at once
+  info: 'How many AI sessions may work issues at the same time. Each is a whole session in a project.'
+  number: { min: 1, max: 8, step: 1 }
+default_scope:
+  label: Default MantisBT project
+  info: 'The name of the MantisBT project a workspace project works against when it remembers none, as Webship site.'
+scopes:
+  label: MantisBT projects the list may switch to
+  info: 'A list of project names. Empty is any project the account can open. Edit it in the Raw YAML tab.'
+work_in:
+  label: Where the AI works
+  info: 'A new branch in the project (a running site shows the change), or a git worktree outside the workspace folders (the project stays as it is).'
+  options:
+    branch: "A branch in the project (default)"
+    worktree: "A worktree outside the workspace folders"
+sandbox:
+  label: Sandbox for the author session
+  info: 'Required: Claude Code''s sandboxed Bash (no network, credentials denied), and no session without it. On Ubuntu 24.04 bubblewrap needs its AppArmor profile (see the tracker''s README). Off: your choice, said in the form.'
+  options:
+    required: "Required (default)"
+    "off": "Off — the session is not sandboxed"
+network_domains:
+  label: Domains the sandbox allows
+  info: 'The package registries the project needs (registry.npmjs.org, repo.packagist.org…). None by default. Edit it in the Raw YAML tab.'
+allow_web:
+  label: Web tools in the author session
+  info: 'WebFetch and WebSearch. Off by default: a link in an issue is not opened.'
+  options:
+    "false": "Off (default)"
+    "true": "On"
+comments_from:
+  label: Notes the AI reads
+  info: 'Members: only notes by the project''s managers, developers and updaters (default). All, or none.'
+  options:
+    members: "Managers, developers and updaters (default)"
+    all: "All notes"
+    none: "No notes"
+outsider_items:
+  label: Issues from outside the project
+  info: 'Reported, or last noted, by a reporter or a viewer of the project, who may be anyone who reports. Analyze: analyze only, unless you tick a confirmation that names them. Refuse: analyze only.'
+  options:
+    analyze: "Analyze only, unless confirmed by name (default)"
+    refuse: "Analyze only"

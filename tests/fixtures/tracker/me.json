@@ -1,0 +1,20 @@
+{
+  "access_level": {
+    "id": 55,
+    "label": "developer",
+    "name": "developer"
+  },
+  "created_at": "2026-11-28T12:35:20+00:00",
+  "email": "someone@example.org",
+  "id": 3,
+  "language": "english",
+  "name": "developer",
+  "projects": [
+    {
+      "id": 1,
+      "name": "Webship site"
+    }
+  ],
+  "real_name": "Developer Test",
+  "timezone": "UTC"
+}
