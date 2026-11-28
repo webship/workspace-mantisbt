@@ -1,0 +1,219 @@
+{
+  "issues": [
+    {
+      "category": {
+        "id": 2,
+        "name": "Interface"
+      },
+      "created_at": "2026-11-28T12:35:20+00:00",
+      "description": "After a wrong password the username field is empty again.",
+      "handler": {
+        "email": "someone@example.org",
+        "id": 3,
+        "name": "developer",
+        "real_name": "Developer Test"
+      },
+      "history": [
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "New Issue",
+          "type": {
+            "id": 1,
+            "name": "issue-new"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "Tag Attached: login",
+          "tag": {
+            "id": 1,
+            "name": "login"
+          },
+          "type": {
+            "id": 25,
+            "name": "tag-added"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "Note Added: 0000001",
+          "note": {
+            "id": 1
+          },
+          "type": {
+            "id": 2,
+            "name": "note-added"
+          },
+          "user": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          }
+        },
+        {
+          "change": " => developer",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Assigned To",
+            "name": "handler"
+          },
+          "message": "Assigned To",
+          "new_value": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          },
+          "old_value": {
+            "id": 0
+          },
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          }
+        },
+        {
+          "change": " => 1.1",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Target Version",
+            "name": "target_version"
+          },
+          "message": "Target Version",
+          "new_value": "1.1",
+          "old_value": "",
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          }
+        },
+        {
+          "change": "new => assigned",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Status",
+            "name": "status"
+          },
+          "message": "Status",
+          "new_value": {
+            "color": "#c2dfff",
+            "id": 50,
+            "label": "assigned",
+            "name": "assigned"
+          },
+          "old_value": {
+            "color": "#fcbdbd",
+            "id": 10,
+            "label": "new",
+            "name": "new"
+          },
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          }
+        }
+      ],
+      "id": 1,
+      "notes": [
+        {
+          "attachments": [],
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "id": 1,
+          "reporter": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          },
+          "text": "Reproduced: the redirect clears the field.",
+          "type": "note",
+          "updated_at": "2026-11-28T12:35:20+00:00",
+          "view_state": {
+            "id": 10,
+            "label": "public",
+            "name": "public"
+          }
+        }
+      ],
+      "priority": {
+        "id": 30,
+        "label": "normal",
+        "name": "normal"
+      },
+      "project": {
+        "id": 1,
+        "name": "Webship site"
+      },
+      "reporter": {
+        "id": 5,
+        "name": "reporter"
+      },
+      "reproducibility": {
+        "id": 70,
+        "label": "have not tried",
+        "name": "have not tried"
+      },
+      "resolution": {
+        "id": 10,
+        "label": "open",
+        "name": "open"
+      },
+      "severity": {
+        "id": 50,
+        "label": "minor",
+        "name": "minor"
+      },
+      "status": {
+        "color": "#c2dfff",
+        "id": 50,
+        "label": "assigned",
+        "name": "assigned"
+      },
+      "sticky": false,
+      "summary": "The login page does not keep the username",
+      "tags": [
+        {
+          "id": 1,
+          "name": "login"
+        }
+      ],
+      "target_version": {
+        "id": 2,
+        "name": "1.1"
+      },
+      "updated_at": "2026-11-28T12:35:20+00:00",
+      "view_state": {
+        "id": 10,
+        "label": "public",
+        "name": "public"
+      }
+    }
+  ]
+}

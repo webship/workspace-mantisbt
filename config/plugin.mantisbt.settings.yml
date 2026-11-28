@@ -1,0 +1,32 @@
+# MantisBT — core/config/plugin.mantisbt.settings.yml
+#
+# The MantisBT the dashboard reads issues from: a site the builder made (https://<name>.ddev.site), or your own. The
+# username and the API token are an account's there, so the dashboard acts as that person:
+# `cmd-tools-mantisbt-cli.sh <site> --connect <login>` makes the token with MantisBT's own code. Never printed.
+# The MantisBT address, without a trailing slash.
+url: CHANGE_ME
+# The username of the account the dashboard reads (and, with writes on, writes) as.
+username: CHANGE_ME
+# The API token of that account (My Account → API Tokens on your own MantisBT).
+token: CHANGE_ME
+# The issues as work items (the tracker family). See @webship.co/workspace-tracker for every key.
+# Writes to MantisBT: notes, statuses, tags, assignees, new issues. Off by default.
+allow_writes: false
+# Author sessions at once.
+max_agents: 1
+# The MantisBT project a workspace project works against when it remembers none: its name (Webship site).
+default_scope: ""
+# The MantisBT projects (their names) the list may be switched to; empty is any project the account can open.
+scopes: []
+# branch: a new branch in the project; worktree: a git worktree outside the workspace folders.
+work_in: branch
+# required: Claude Code's sandbox for the author session, and no session without it; off: a person's choice.
+sandbox: required
+# Domains the sandbox allows (the project's package registries).
+network_domains: []
+# WebFetch and WebSearch in the author session.
+allow_web: false
+# The notes a snapshot keeps: members (the project's managers, developers and updaters), all, none.
+comments_from: members
+# An issue from outside the project (reported, or last noted, by a reporter or a viewer of the project, who may be anyone who reports): analyze (work it only after a confirmation that names its author) or refuse.
+outsider_items: analyze

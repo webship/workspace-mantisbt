@@ -1,0 +1,120 @@
+{
+  "issues": [
+    {
+      "category": {
+        "id": 3,
+        "name": "Back end"
+      },
+      "created_at": "2026-11-28T12:35:20+00:00",
+      "description": "The CSV export of the issue list has no column for the date submitted.",
+      "history": [
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "New Issue",
+          "type": {
+            "id": 1,
+            "name": "issue-new"
+          },
+          "user": {
+            "id": 4,
+            "name": "updater"
+          }
+        },
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "Tag Attached: export",
+          "tag": {
+            "id": 2,
+            "name": "export"
+          },
+          "type": {
+            "id": 25,
+            "name": "tag-added"
+          },
+          "user": {
+            "id": 4,
+            "name": "updater"
+          }
+        },
+        {
+          "change": "new => acknowledged",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Status",
+            "name": "status"
+          },
+          "message": "Status",
+          "new_value": {
+            "color": "#ffcd85",
+            "id": 30,
+            "label": "acknowledged",
+            "name": "acknowledged"
+          },
+          "old_value": {
+            "color": "#fcbdbd",
+            "id": 10,
+            "label": "new",
+            "name": "new"
+          },
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 4,
+            "name": "updater"
+          }
+        }
+      ],
+      "id": 2,
+      "priority": {
+        "id": 20,
+        "label": "low",
+        "name": "low"
+      },
+      "project": {
+        "id": 1,
+        "name": "Webship site"
+      },
+      "reporter": {
+        "id": 4,
+        "name": "updater"
+      },
+      "reproducibility": {
+        "id": 70,
+        "label": "have not tried",
+        "name": "have not tried"
+      },
+      "resolution": {
+        "id": 10,
+        "label": "open",
+        "name": "open"
+      },
+      "severity": {
+        "id": 10,
+        "label": "feature",
+        "name": "feature"
+      },
+      "status": {
+        "color": "#ffcd85",
+        "id": 30,
+        "label": "acknowledged",
+        "name": "acknowledged"
+      },
+      "sticky": false,
+      "summary": "Exported reports have no date",
+      "tags": [
+        {
+          "id": 2,
+          "name": "export"
+        }
+      ],
+      "updated_at": "2026-11-28T12:35:20+00:00",
+      "view_state": {
+        "id": 10,
+        "label": "public",
+        "name": "public"
+      }
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "issues": [
+    {
+      "attachments": [
+        {
+          "content_type": "text/plain; charset=us-ascii",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "filename": "upload-error.txt",
+          "id": 1,
+          "reporter": {
+            "id": 5,
+            "name": "reporter"
+          },
+          "size": 28
+        }
+      ],
+      "category": {
+        "id": 3,
+        "name": "Back end"
+      },
+      "created_at": "2026-11-28T12:35:20+00:00",
+      "description": "An upload of a 3 MB file ends with an error page.",
+      "fixed_in_version": {
+        "id": 1,
+        "name": "1.0"
+      },
+      "handler": {
+        "email": "someone@example.org",
+        "id": 3,
+        "name": "developer",
+        "real_name": "Developer Test"
+      },
+      "history": [
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "New Issue",
+          "type": {
+            "id": 1,
+            "name": "issue-new"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "Note Added: 0000002",
+          "note": {
+            "id": 2
+          },
+          "type": {
+            "id": 2,
+            "name": "note-added"
+          },
+          "user": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          }
+        },
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "Note Added: 0000003",
+          "note": {
+            "id": 3
+          },
+          "type": {
+            "id": 2,
+            "name": "note-added"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "file": {
+            "filename": "upload-error.txt",
+            "id": 1
+          },
+          "message": "File Added: upload-error.txt",
+          "type": {
+            "id": 9,
+            "name": "file-added"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "change": " => developer",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Assigned To",
+            "name": "handler"
+          },
+          "message": "Assigned To",
+          "new_value": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          },
+          "old_value": {
+            "id": 0
+          },
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "change": " => 1.0",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Target Version",
+            "name": "target_version"
+          },
+          "message": "Target Version",
+          "new_value": "1.0",
+          "old_value": "",
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "change": " => 1.0",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Fixed in Version",
+            "name": "fixed_in_version"
+          },
+          "message": "Fixed in Version",
+          "new_value": "1.0",
+          "old_value": "",
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "change": "new => resolved",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Status",
+            "name": "status"
+          },
+          "message": "Status",
+          "new_value": {
+            "color": "#d2f5b0",
+            "id": 80,
+            "label": "resolved",
+            "name": "resolved"
+          },
+          "old_value": {
+            "color": "#fcbdbd",
+            "id": 10,
+            "label": "new",
+            "name": "new"
+          },
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "change": "open => fixed",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "field": {
+            "label": "Resolution",
+            "name": "resolution"
+          },
+          "message": "Resolution",
+          "new_value": {
+            "id": 20,
+            "label": "fixed",
+            "name": "fixed"
+          },
+          "old_value": {
+            "id": 10,
+            "label": "open",
+            "name": "open"
+          },
+          "type": {
+            "id": 0,
+            "name": "field-updated"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        },
+        {
+          "change": "related to 0000004",
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "issue": {
+            "id": 4
+          },
+          "message": "Relationship added",
+          "relationship": {
+            "id": 1,
+            "label": "related to",
+            "name": "related-to"
+          },
+          "type": {
+            "id": 18,
+            "name": "relationship-added"
+          },
+          "user": {
+            "id": 2,
+            "name": "manager"
+          }
+        }
+      ],
+      "id": 3,
+      "notes": [
+        {
+          "attachments": [],
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "id": 2,
+          "reporter": {
+            "email": "someone@example.org",
+            "id": 3,
+            "name": "developer",
+            "real_name": "Developer Test"
+          },
+          "text": "Fixed with a larger upload limit.",
+          "type": "note",
+          "updated_at": "2026-11-28T12:35:20+00:00",
+          "view_state": {
+            "id": 10,
+            "label": "public",
+            "name": "public"
+          }
+        },
+        {
+          "attachments": [],
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "id": 3,
+          "reporter": {
+            "id": 5,
+            "name": "reporter"
+          },
+          "text": "Confirmed: a 3 MB file goes through now.",
+          "type": "note",
+          "updated_at": "2026-11-28T12:35:20+00:00",
+          "view_state": {
+            "id": 10,
+            "label": "public",
+            "name": "public"
+          }
+        }
+      ],
+      "priority": {
+        "id": 40,
+        "label": "high",
+        "name": "high"
+      },
+      "project": {
+        "id": 1,
+        "name": "Webship site"
+      },
+      "relationships": [
+        {
+          "id": 1,
+          "issue": {
+            "handler": {
+              "email": "someone@example.org",
+              "id": 3,
+              "name": "developer",
+              "real_name": "Developer Test"
+            },
+            "id": 4,
+            "resolution": {
+              "id": 20,
+              "label": "fixed",
+              "name": "fixed"
+            },
+            "status": {
+              "color": "#c9ccc4",
+              "id": 90,
+              "label": "closed",
+              "name": "closed"
+            },
+            "summary": "The upload error page has no way back"
+          },
+          "type": {
+            "id": 1,
+            "label": "related to",
+            "name": "related-to"
+          }
+        }
+      ],
+      "reporter": {
+        "id": 5,
+        "name": "reporter"
+      },
+      "reproducibility": {
+        "id": 70,
+        "label": "have not tried",
+        "name": "have not tried"
+      },
+      "resolution": {
+        "id": 20,
+        "label": "fixed",
+        "name": "fixed"
+      },
+      "severity": {
+        "id": 60,
+        "label": "major",
+        "name": "major"
+      },
+      "status": {
+        "color": "#d2f5b0",
+        "id": 80,
+        "label": "resolved",
+        "name": "resolved"
+      },
+      "sticky": false,
+      "summary": "Attachments larger than 2 MB fail",
+      "target_version": {
+        "id": 1,
+        "name": "1.0"
+      },
+      "updated_at": "2026-11-28T13:09:09+00:00",
+      "view_state": {
+        "id": 10,
+        "label": "public",
+        "name": "public"
+      }
+    }
+  ]
+}

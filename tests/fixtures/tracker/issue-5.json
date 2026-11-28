@@ -1,0 +1,69 @@
+{
+  "issues": [
+    {
+      "category": {
+        "id": 1,
+        "name": "General"
+      },
+      "created_at": "2026-11-28T12:35:20+00:00",
+      "description": "The welcome mail says \"Welcom\".",
+      "history": [
+        {
+          "created_at": "2026-11-28T12:35:20+00:00",
+          "message": "New Issue",
+          "type": {
+            "id": 1,
+            "name": "issue-new"
+          },
+          "user": {
+            "id": 5,
+            "name": "reporter"
+          }
+        }
+      ],
+      "id": 5,
+      "priority": {
+        "id": 20,
+        "label": "low",
+        "name": "low"
+      },
+      "project": {
+        "id": 1,
+        "name": "Webship site"
+      },
+      "reporter": {
+        "id": 5,
+        "name": "reporter"
+      },
+      "reproducibility": {
+        "id": 70,
+        "label": "have not tried",
+        "name": "have not tried"
+      },
+      "resolution": {
+        "id": 10,
+        "label": "open",
+        "name": "open"
+      },
+      "severity": {
+        "id": 30,
+        "label": "text",
+        "name": "text"
+      },
+      "status": {
+        "color": "#fcbdbd",
+        "id": 10,
+        "label": "new",
+        "name": "new"
+      },
+      "sticky": false,
+      "summary": "A typo in the welcome mail",
+      "updated_at": "2026-11-28T12:35:20+00:00",
+      "view_state": {
+        "id": 10,
+        "label": "public",
+        "name": "public"
+      }
+    }
+  ]
+}
