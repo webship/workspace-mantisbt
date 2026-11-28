@@ -173,21 +173,22 @@ test('the writes: a note, a status, tags, an assignee and a new issue, as the pe
   assert.deepStrictEqual((await p.transitions!(SCOPE, '1')).map((t) => `${t.id}=${t.name}`),
     ['status:new=new', 'status:feedback=feedback', 'status:acknowledged=acknowledged', 'status:confirmed=confirmed', 'status:resolved=resolved (fixed)', 'status:closed=closed (fixed)'], 'every status but its own');
   assert.strictEqual((await p.transition!(SCOPE, '1', 'status:resolved')).ok, true);
-  assert.deepStrictEqual(last('PATCH', /^issues\/1$/).body, { issue: { status: { name: 'resolved' }, resolution: { name: 'fixed' } } });
+  assert.deepStrictEqual(last('PATCH', /^issues\/1$/).body, { status: { name: 'resolved' }, resolution: { name: 'fixed' } }, 'MantisBT merges the body into the issue: its fields at the top');
   assert.strictEqual((await p.transition!(SCOPE, '1', 'status:confirmed')).ok, true);
-  assert.deepStrictEqual(last('PATCH', /^issues\/1$/).body, { issue: { status: { name: 'confirmed' } } });
+  assert.deepStrictEqual(last('PATCH', /^issues\/1$/).body, { status: { name: 'confirmed' } });
   assert.match((await p.transition!(SCOPE, '1', 'column:2')).error, /not a status of MantisBT: column:2/);
+  assert.match((await p.transition!(SCOPE, '1', 'status:done')).error, /not a status of MantisBT: status:done/, 'a status MantisBT has not, refused before it is asked');
   assert.strictEqual((await p.labels!(SCOPE, '1', ['docs', 'LOGIN'], [])).ok, true);
   assert.deepStrictEqual(last('POST', /^issues\/1\/tags$/).body, { tags: [{ name: 'docs' }] }, 'a tag the issue has, whatever its case, is not added again');
   assert.strictEqual((await p.labels!(SCOPE, '1', [], ['login'])).ok, true);
   const tag = fixture('issue-1').issues[0].tags[0].id;
   assert.ok(last('DELETE', new RegExp(`^issues/1/tags/${tag}$`)), 'a tag taken off by its id');
   assert.strictEqual((await p.assign!(SCOPE, '2', 'me')).ok, true);
-  assert.deepStrictEqual(last('PATCH', /^issues\/2$/).body, { issue: { handler: { name: 'developer' } } });
+  assert.deepStrictEqual(last('PATCH', /^issues\/2$/).body, { handler: { name: 'developer' } });
   assert.strictEqual((await p.assign!(SCOPE, '2', 'manager')).ok, true);
-  assert.deepStrictEqual(last('PATCH', /^issues\/2$/).body, { issue: { handler: { name: 'manager' } } });
-  for (const who of ['updater', 'reporter', 'viewer']) {
-    assert.match((await p.assign!(SCOPE, '2', who)).error, new RegExp(`${who} is a ${who} of Webship site: MantisBT gives issues to its developers and above`));
+  assert.deepStrictEqual(last('PATCH', /^issues\/2$/).body, { handler: { name: 'manager' } });
+  for (const [who, said] of [['updater', 'an updater'], ['reporter', 'a reporter'], ['viewer', 'a viewer']]) {
+    assert.match((await p.assign!(SCOPE, '2', who)).error, new RegExp(`${who} is ${said} of Webship site: MantisBT gives issues to its developers and above`));
   }
   assert.match((await p.assign!(SCOPE, '2', 'stranger')).error, /stranger is not someone Webship site has/);
   assert.deepStrictEqual(await p.create!(SCOPE, { title: 'Webship test new', body: 'A new one' }), { ok: true, error: '', url: 'https://mantisbt.test/view.php?id=9', id: '9' });

@@ -40,6 +40,8 @@ export const TOKEN_RE = /(?<![A-Za-z0-9_-])[A-Za-z0-9_-]{32}(?![A-Za-z0-9_-])/;
 const KEEP_MS = 5 * 60 * 1000;
 /** The access levels MantisBT gives issues to by default (handle_bug_threshold: a developer and above). */
 const HANDLERS = new Set(['developer', 'manager', 'administrator']);
+/** MantisBT's statuses, in the order of its workflow (status_enum_string by default). */
+const STATUSES = ['new', 'feedback', 'acknowledged', 'confirmed', 'assigned', 'resolved', 'closed'];
 /** The statuses an open issue is not in: MantisBT's resolved and closed. */
 const DONE = new Set(['resolved', 'closed']);
 
@@ -296,17 +298,18 @@ export function mantisbtTracker(api: PluginApi): TrackerProvider {
     transitions: async (scope, id) => {
       const i = await issueIn(scope, id);
       const now = String(i.status && i.status.name || '').toLowerCase();
-      const statuses = ['new', 'feedback', 'acknowledged', 'confirmed', 'assigned', 'resolved', 'closed'];
+      const statuses = STATUSES;
       return statuses.filter((s) => s !== now).map((s) => ({ id: `status:${s}`, name: s === 'resolved' ? 'resolved (fixed)' : s === 'closed' ? 'closed (fixed)' : s }));
     },
     transition: async (scope, id, to) => {
       try {
         const i = await issueIn(scope, id);
         const m = /^status:([a-z]+)$/.exec(String(to));
-        if (!m) return { ok: false, error: `not a status of MantisBT: ${to}` };
+        if (!m || !STATUSES.includes(m[1])) return { ok: false, error: `not a status of MantisBT: ${to}` };
+        // MantisBT merges the body into the issue: its fields at the top, as the issue has them.
         const body: Record<string, unknown> = { status: { name: m[1] } };
         if (m[1] === 'resolved' || m[1] === 'closed') body.resolution = { name: 'fixed' };
-        return await write('PATCH', `issues/${i.id}`, { issue: body }, issueUrl(String(i.id)));
+        return await write('PATCH', `issues/${i.id}`, body, issueUrl(String(i.id)));
       } catch (e) { return failed(e); }
     },
     labels: async (scope, id, add, remove) => {
@@ -335,10 +338,11 @@ export function mantisbtTracker(api: PluginApi): TrackerProvider {
           const found = [...people.values()].find((p) => p.username.toLowerCase() === w || p.name.toLowerCase() === w);
           if (!found) throw new Error(`${who} is not someone ${scope.id} has`);
           // MantisBT gives issues to its developers and above (handle_bug_threshold): not to an updater, a reporter or a viewer.
-          if (!HANDLERS.has(found.access.toLowerCase())) throw new Error(`${who} is a ${found.access || 'person'} of ${scope.id}: MantisBT gives issues to its developers and above`);
+          const level = found.access || 'person';
+          if (!HANDLERS.has(found.access.toLowerCase())) throw new Error(`${who} is ${/^[aeiou]/i.test(level) ? 'an' : 'a'} ${level} of ${scope.id}: MantisBT gives issues to its developers and above`);
           name = found.username;
         }
-        return await write('PATCH', `issues/${i.id}`, { issue: { handler: { name } } }, issueUrl(String(i.id)));
+        return await write('PATCH', `issues/${i.id}`, { handler: { name } }, issueUrl(String(i.id)));
       } catch (e) { return failed(e); }
     },
     create: async (scope, item) => {
