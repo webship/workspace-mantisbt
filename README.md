@@ -172,7 +172,9 @@ rows of sites and code folders carry the **MANTISBT** menu, once they have a Man
 - **Result**: the branch, its commits and the notes, the reviewer role, and the note to post.
 - With writes on (`allow_writes: true`): a note, a status (resolved and closed with the resolution fixed), tags
   (MantisBT makes a tag that is not there yet), an assignee (`me`, or one of the project's developers and above, by
-  username or real name) and a new issue (in the category General), each your click after a preview.
+  username or real name) and a new issue (in the category General), each your click after a preview. MantisBT keeps
+  a resolved or closed issue read-only below a manager (its own rule): a write to one is refused by MantisBT, and the
+  dashboard says so as MantisBT gave it.
 
 **Who is inside.** Each person's standing is their access level in the project: its managers and administrators are
 owners of it, its developers and updaters members. A reporter or a viewer, who may be anyone who reports, is outside.
