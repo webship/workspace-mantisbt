@@ -1,6 +1,6 @@
 {
   "name": "@webship.co/workspace-mantisbt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MantisBT for Webship Workspace: the builder (`cmd-mantisbt-project.sh`, a site of the open-source issue tracker on the Workspace's php stack, from MantisBT's release tarball, its SHA-256 checked), its tool (`cmd-tools-mantisbt-cli.sh`), the default accounts on MantisBT's access levels and a sample project, its issues as work items of the Workspace's trackers, and its AI agents, skills, commands and prompts.",
   "main": "dist/src/index.js",
   "types": "dist/src/index.d.ts",
@@ -110,7 +110,7 @@
     "i18n"
   ],
   "dependencies": {
-    "@webship.co/workspace-tracker": "^1.0.2"
+    "@webship.co/workspace-tracker": "^1.0.3"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
