@@ -235,6 +235,10 @@ page. The suite leaves the site as it found it.
 | Prompt | `mantisbt-build-and-test` | Build a site and prove it with its first feature |
 | Prompt | `mantisbt-issue-to-branch` | Work an issue on a branch |
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC (see `LICENSE`). MantisBT itself is GPL-2.0: the plugin downloads MantisBT's own release and carries none of its
